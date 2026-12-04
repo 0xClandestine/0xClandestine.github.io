@@ -47,10 +47,6 @@ cv:
     open_source:
       - "Active open-source contributor since 2020. I've contributed to projects including **Solady**, **OpenZeppelin**, and **Foundry**, along with hundreds of pull requests, reviews, and commits across both public and private repositories."
 
-    tools:
-      - label: "Stack"
-        details: "Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX"
-
 design:
   theme: engineeringresumes
   colors:

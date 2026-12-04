@@ -42,6 +42,3 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 # Open Source
 Active open-source contributor since 2020. I've contributed to projects including **Solady**, **OpenZeppelin**, and **Foundry**, along with hundreds of pull requests, reviews, and commits across both public and private repositories.
-
-# Tools
-**Stack:** Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX
