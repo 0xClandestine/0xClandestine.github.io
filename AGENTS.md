@@ -21,7 +21,7 @@ The site has TWO hand-maintained sources of truth. Never change text in one with
 | About `.prose` lead | `cv.sections.summary` first entry |
 | About `.prose` paragraphs | `cv.sections.summary` remaining entries |
 | Experience timeline (`.tl-item`) | `cv.sections.experience` entries |
-| Open-source paragraph | `cv.sections.open_source` single entry (one sentence) |
+| Open-source paragraph | `cv.sections.open_source` single entry (one sentence, project names bold) |
 | Name, headline, location, email, GitHub, X rail | `cv.name`, `cv.headline`, `cv.location`, `cv.email`, `cv.social_networks` |
 
 - **Writing / tweet cards** — `index.html` only. The resume has no writing section.
@@ -46,4 +46,4 @@ python3 scripts/build-resume.py
 - YAML gotchas (rendercv validates strictly):
   - A colon followed by a space inside a plain scalar breaks the file. Quote any string containing `: ` in double quotes.
   - Keep sections as lists of entries; `cv.sections` does not accept extra keys.
-  - Keep `open_source` as one sentence of `**bold**`-marked numbers joined by `, ` or ` and `.
+  - Keep `open_source` as one sentence with `**bold**` project names.

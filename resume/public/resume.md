@@ -41,7 +41,7 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 
 # Open Source
-Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own: **293** merged PRs, **448** PRs opened, **287** reviews, **84** issues, **2,315** commits, and **1,062** private work.
+Active open-source contributor since 2020. I've contributed to projects including **Solady**, **OpenZeppelin**, and **Foundry**, along with hundreds of pull requests, reviews, and commits across both public and private repositories.
 
 # Tools
 **Stack:** Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX
