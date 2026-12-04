@@ -189,22 +189,26 @@ def build_private() -> None:
             project, _, contact = line.partition(" — ")
             if ": " in contact:
                 contact = contact.rsplit(": ", 1)[0].strip()
-            # Split "Name, handle" across two lines (name first, handle right-aligned)
-            name_part, sep, handle = contact.partition(", ")
-            # "@handle (Network)" → "Network: @handle"
+            # Split "Name, handle"; "@handle (Network)" → "Network: @handle"
+            person, sep, handle = contact.partition(", ")
             handle_match = re.match(r"^(\S+)\s*\(([^)]+)\)\s*$", handle)
             if handle_match:
                 handle = f"{handle_match.group(2)}: {handle_match.group(1)}"
-            date = f"{name_part}\n{handle}" if sep else contact
-            entries.append({
-                "name": f"**{project.strip()}**",
-                "date": date,
-            })
+            if sep:
+                entries.append({
+                    "name": f"**{project.strip()}** — {person}",
+                    "date": handle,
+                })
+            else:
+                entries.append({
+                    "name": f"**{project.strip()}**",
+                    "date": contact,
+                })
         cv["sections"]["references"] = entries
         # References render as right-aligned rows (project left, contact right)
         design = public.setdefault("design", {})
         entries_design = design.setdefault("entries", {})
-        entries_design["date_and_location_width"] = "4.5cm"
+        entries_design["date_and_location_width"] = "5.5cm"
         sections_design = design.setdefault("sections", {})
         sections_design["space_between_regular_entries"] = "0.6em"
         # Normal entries render the name verbatim so markdown bold can live in
