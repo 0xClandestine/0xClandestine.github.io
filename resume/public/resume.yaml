@@ -52,7 +52,7 @@ cv:
         details: "Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX"
 
 design:
-  theme: moderncv
+  theme: engineeringresumes
   typography:
     font_family: Roboto
   colors:
