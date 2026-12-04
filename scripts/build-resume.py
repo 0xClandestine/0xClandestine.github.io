@@ -56,7 +56,7 @@ def parse_date(text: str) -> str:
     """Accept '2019', 'Jan 2019', '2019-01' — rendercv handles all three."""
     part = text.strip().replace(",", "")
     if re.fullmatch(r"\d{4}", part):
-        return part
+        return int(part)
     if re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", part):
         return part
     month, _, year = part.partition(" ")
@@ -183,6 +183,19 @@ def build_private() -> None:
         cv["sections"]["references"] = [
             ref.strip() for ref in references.split(";") if ref.strip()
         ]
+
+    # Order: summary, experience, education, awards, open_source, tools, references
+    order = ["summary", "experience", "education", "awards",
+             "open_source", "tools", "references"]
+    sections = cv["sections"]
+    ordered = {}
+    for key in order:
+        if key in sections:
+            ordered[key] = sections[key]
+    for key, value in sections.items():
+        if key not in ordered:
+            ordered[key] = value
+    cv["sections"] = ordered
 
     OUT_DIR.mkdir(exist_ok=True)
     with open(MERGED, "w") as f:
