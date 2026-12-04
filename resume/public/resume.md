@@ -12,7 +12,7 @@ Self-taught engineer with nearly 7 years of professional experience building and
 I've written and audited contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. Gas costs forced me deep into optimization and computer science fundamentals; I enjoy making computers do less work.
 
 # Experience
-## **EigenLayer**, Senior smart contract engineer · protocol team
+## **Senior smart contract engineer · protocol team**, EigenLayer
 
 2024 – 2026
 
@@ -24,7 +24,7 @@ I've written and audited contracts that have secured billions in deposits at pea
 
 
 
-## **Contracting business**, Smart contract consulting & development · owner
+## **Smart contract consulting & development · owner**, Contracting business
 
 2022 – 2024
 
@@ -36,7 +36,7 @@ I've written and audited contracts that have secured billions in deposits at pea
 
 
 
-## **Olympus DAO**, Senior smart contract engineer · protocol team
+## **Senior smart contract engineer · protocol team**, Olympus DAO
 
 2021 – 2022
 
