@@ -53,8 +53,6 @@ cv:
 
 design:
   theme: engineeringresumes
-  typography:
-    font_family: Roboto
   colors:
     body: rgb(58, 53, 49)
     name: rgb(0, 0, 0)
