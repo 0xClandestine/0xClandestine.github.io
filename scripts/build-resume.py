@@ -182,18 +182,21 @@ def build_private() -> None:
 
     # References — private only; never on the public resume
     if references:
-        entries = [ref.strip() for ref in references.split(";") if ref.strip()]
-        formatted = []
-        for line in entries:
-            # bold the project ("Olympus DAO — Indigo"), keep the rest as-is
-            if " — " in line:
-                head, _, rest = line.partition(" — ")
-                formatted.append(f"**{head}** — {rest}")
-            else:
-                formatted.append(line)
+        entries = []
+        for line in (ref.strip() for ref in references.split(";")):
+            if not line:
+                continue
+            # "Project — Name, handle[: role]" — keep project + contact, drop the role
+            project, _, contact = line.partition(" — ")
+            if ": " in contact:
+                contact = contact.rsplit(": ", 1)[0].strip()
+            entries.append({
+                "name": project.strip(),
+                "summary": contact.strip(),
+            })
         if ref_note:
-            formatted.append(f"*{ref_note}*")
-        cv["sections"]["references"] = formatted
+            entries.append({"name": f"*{ref_note}*"})
+        cv["sections"]["references"] = entries
 
     # Order: summary, experience, education, awards, open_source, tools, references
     order = ["summary", "experience", "education", "awards",
