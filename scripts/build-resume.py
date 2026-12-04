@@ -160,6 +160,7 @@ def build_private() -> None:
         templates["education_entry"] = {
             "degree_column": None,
             "main_column": "**INSTITUTION**, DEGREE\nSUMMARY\nHIGHLIGHTS",
+            "date_and_location_column": "LOCATION\nDATE",
         }
 
     # References fit on one page: tighten the vertical margins (private only)
