@@ -1,24 +1,34 @@
 # Resume
 
-`public/` — the committed, site-facing resume. `private/` — local-only notes and drafts,
-gitignored, never deployed.
+`public/` — the committed, site-facing resume. `private/` — the local-only private resume
+(gitignored, never deployed, never committed).
 
-The source of truth is `public/resume.yaml` (rendercv, YAML → PDF/HTML/MD). Edit the YAML,
-then re-render:
+**One command builds both** (repo root, Python ≥ 3.12 — brew python3.13 on this machine):
 
 ```bash
 export PATH="$HOME/Library/Python/3.13/bin:$PATH"
-rendercv render resume/public/resume.yaml \
-  --pdf-path resume.pdf --html-path resume.html --markdown-path resume.md
+python3 scripts/build-resume.py
 ```
 
-This also leaves Typst/PNG preview artifacts under `public/rendercv_output/` (gitignored).
+- `--public` — public only (`public/resume.yaml` → `public/resume.{pdf,html,md}`)
+- `--private` — private only (`.env` + `public/resume.yaml` → `private/resume-private.*`)
+- default — both
+
+The public resume is rendered from `public/resume.yaml` (rendercv) and committed.
+The private resume merges the public YAML with the real DOX from `.env` (gitignored:
+name, address, phone, email, education, award) and renders into `private/`.
+
+Both renders also leave Typst/PNG preview artifacts under `rendercv_output/`
+(gitignored — safe to leave behind).
 
 Notes:
 
-- Requires Python ≥ 3.12 (rendercv 2.x). On this machine that's the brew python3.13.
+- `.env` must contain the `PRIVATE_*` keys from `.env.example` — copy the example and fill in.
+  The merged YAML is written to `private/resume-private.merged.yaml` (gitignored).
 - rendercv needs the `[full]` extra: `pip install "rendercv[full]"`.
 - YAML gotcha: a colon followed by a space inside a plain scalar breaks the file.
   Quote any string containing `: ` in double quotes (or single quotes around apostrophes).
-- The old hand-rolled pipeline (`scripts/build-resume.py`, the `resume-print.*` variants)
-  was retired in favor of rendercv.
+- The old hand-rolled pipeline (v1 `scripts/build-resume.py` and the `resume-print.*`
+  variants) was retired; the current `scripts/build-resume.py` here is the rendercv driver.
+
+Never commit `.env` or anything under `resume/private/`.

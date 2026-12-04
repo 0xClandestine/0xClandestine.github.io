@@ -7,6 +7,9 @@ The site has TWO hand-maintained sources of truth. Never change text in one with
 - `resume/public/resume.yaml` — the resume (rendercv YAML). Plain prose, no raw HTML — rendercv
   breaks on markup.
 
+- Never commit `.env` or anything under `resume/private/` (DOX). The private resume is built
+  from `.env` + the public YAML by the same `build-resume.py`.
+
 ## Edit rules
 
 - **Any text change to shared content MUST touch both files.** One source edited alone is a
@@ -30,17 +33,19 @@ The site has TWO hand-maintained sources of truth. Never change text in one with
 
 ## After editing
 
-- Re-render the resume:
+- **Run `scripts/build-resume.py` before committing.** It renders both resumes and fails
+  loudly if the render breaks — never commit a resume that hasn't been re-rendered:
 
 ```bash
 export PATH="$HOME/Library/Python/3.13/bin:$PATH"
-rendercv render resume/public/resume.yaml \
-  --pdf-path resume.pdf --html-path resume.html --markdown-path resume.md
-rm -rf resume/public/rendercv_output
+python3 scripts/build-resume.py
 ```
+
+  (Needs a filled-in `.env` for the private resume; without one the private build is skipped
+  and the public one still renders.)
 
 - Check the HTML parses (no unclosed tags) and the numbers match. Commit site + resume in one commit.
 - YAML gotchas (rendercv validates strictly):
   - A colon followed by a space inside a plain scalar breaks the file. Quote any string containing `: ` in double quotes.
   - Keep sections as lists of entries; `cv.sections` does not accept extra keys.
-  - The diagram values in `open_source` stats must remain `number label` pairs joined by ` · `.
+  - The stat values in `open_source` must remain `number label` pairs joined by ` · `.
