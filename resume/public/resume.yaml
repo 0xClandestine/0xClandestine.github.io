@@ -6,7 +6,7 @@
 
 cv:
   name: 0xclandestine
-  headline: Smart Contracts and Local AI Kernels
+  headline: Smart Contracts and Local AI
   location: Austin, TX
   email: optimizestuff@proton.me
   social_networks:
@@ -52,7 +52,9 @@ cv:
         details: "Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX"
 
 design:
-  theme: sb2nov
+  theme: moderncv
+  typography:
+    font_family: Roboto
   colors:
     body: rgb(58, 53, 49)
     name: rgb(0, 0, 0)
@@ -60,3 +62,10 @@ design:
     connections: rgb(0, 0, 0)
     section_titles: rgb(0, 0, 0)
     links: rgb(0, 0, 0)
+  templates:
+    education_entry:
+      date_and_location_column: "LOCATION\nDATE"
+    normal_entry:
+      date_and_location_column: "LOCATION\nDATE"
+    experience_entry:
+      date_and_location_column: "LOCATION\nDATE"
