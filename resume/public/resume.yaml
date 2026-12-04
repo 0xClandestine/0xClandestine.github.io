@@ -44,9 +44,6 @@ cv:
         highlights:
           - Core contract team for the second major release.
 
-    open_source:
-      - "Active open-source contributor since 2020. I've contributed to projects including **Solady**, **OpenZeppelin**, and **Foundry**, along with hundreds of pull requests, reviews, and commits across both public and private repositories."
-
 design:
   theme: engineeringresumes
   colors:
