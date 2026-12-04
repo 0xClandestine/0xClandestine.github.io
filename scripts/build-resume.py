@@ -163,8 +163,11 @@ def build_private() -> None:
     # References fit on one page: tighten the vertical margins (private only)
     design = public.setdefault("design", {})
     page = design.setdefault("page", {})
-    page["top_margin"] = "0.5in"
-    page["bottom_margin"] = "0.5in"
+    page["top_margin"] = "0.4in"
+    page["bottom_margin"] = "0.4in"
+    # Tighten line density so References pulls up onto page 1
+    typography = design.setdefault("typography", {})
+    typography["line_spacing"] = "0.4em"
 
     # Awards
     if award:
