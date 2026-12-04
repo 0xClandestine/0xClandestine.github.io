@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=https://github.com/rendercv/rendercv/blob/main/schema.json?raw=true
+
+# The resume's single source of truth. Edit this file and re-render with:
+#   rendercv render resume/public/resume.yaml \
+#     --pdf-path resume.pdf --html-path resume.html --markdown-path resume.md
+
+cv:
+  name: 0xclandestine
+  headline: Ethereum contracts · MLX GPU kernels
+  location: Austin, TX
+  email: optimizestuff@proton.me
+  social_networks:
+    - network: GitHub
+      username: 0xclandestine
+    - network: X
+      username: 0xClandestine
+
+  sections:
+    summary:
+      - I enjoy making computers do less work.
+      - "I'm self-taught: business degree, no CS background. I learned to program between lectures, from Stack Overflow and docs, in the pre-AI era — so you had to actually figure things out. The entry point was a personal project, automating my trading portfolio to cut risk."
+      - "Solidity clicked when I wanted the same on-chain — with Uniswap, Sushi and the early dapps. There's no other place where a program is like this: anyone can publish an app that no one can shut down from the outside, and it stays up long after its authors move on. It keeps pulling me back — I'm in love with Ethereum."
+      - "When gas got expensive, bad design meant an unusable app, so I went deep on optimization — which pulled me into the fundamentals of computer science. You can't optimize primitives you don't understand."
+      - "Some contracts I've written have held billions in deposits at their peak, without loss of funds. The work hasn't changed: design the protocol, then write code that stays correct while real money moves through it."
+
+    experience:
+      - company: EigenLayer
+        position: Senior smart contract engineer · protocol team
+        start_date: 2024
+        end_date: 2026
+        highlights:
+          - Core contract team across many major protocol releases.
+          - "When the term \"autoresearch\" was coined, I shifted focus into agentic research and optimization, helping to create Darkbloom and Yukon."
+          - Solidity · EVM · Ethereum · Metal · Rust
+
+      - company: Contracting business
+        position: Smart contract consulting & development · owner
+        start_date: 2022
+        end_date: 2024
+        highlights:
+          - "Ran a contracting business offering smart contract consulting and hands-on development, on engagements from a few weeks to over a year."
+          - "Clients included Fjord Foundry, where I drafted the core contracts for a liquidity bootstrapping protocol."
+          - Solidity · TypeScript · Ethereum
+
+      - company: Olympus DAO
+        position: Senior smart contract engineer · protocol team
+        start_date: 2021
+        end_date: 2022
+        highlights:
+          - Core contract team for the second major release.
+          - Solidity · Ethereum
+
+    open_source:
+      - "Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own."
+      - "293 merged PRs · 448 PRs opened · 287 reviews · 84 issues · 2,315 commits · 1,062 private work"
+
+    tools:
+      - label: "Stack"
+        details: "Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX"
+
+design:
+  theme: classic
+  colors:
+    name: rgb(204, 88, 0)
+    headline: rgb(204, 88, 0)
+    section_titles: rgb(204, 88, 0)
+
