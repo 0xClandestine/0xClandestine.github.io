@@ -22,8 +22,6 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 - When the term "autoresearch" was coined, I shifted focus into agentic research and optimization, helping to create Darkbloom and Yukon.
 
-- Solidity · EVM · Ethereum · Metal · Rust
-
 
 
 ## **Smart contract consulting & development · owner**
@@ -36,8 +34,6 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 - Clients included Fjord Foundry, where I drafted the core contracts for a liquidity bootstrapping protocol.
 
-- Solidity · TypeScript · Ethereum
-
 
 
 ## **Senior smart contract engineer · protocol team**
@@ -47,8 +43,6 @@ I've written contracts that have secured billions in deposits at peak with zero 
 *Olympus DAO*
 
 - Core contract team for the second major release.
-
-- Solidity · Ethereum
 
 
 

@@ -6,7 +6,7 @@
 
 cv:
   name: 0xclandestine
-  headline: Ethereum contracts · MLX GPU kernels
+  headline: Smart Contracts and Local AI Kernels
   location: Austin, TX
   email: optimizestuff@proton.me
   social_networks:
@@ -28,7 +28,6 @@ cv:
         highlights:
           - Core contract team across many major protocol releases.
           - "When the term \"autoresearch\" was coined, I shifted focus into agentic research and optimization, helping to create Darkbloom and Yukon."
-          - Solidity · EVM · Ethereum · Metal · Rust
 
       - company: Contracting business
         position: Smart contract consulting & development · owner
@@ -37,7 +36,6 @@ cv:
         highlights:
           - "Ran a contracting business offering smart contract consulting and hands-on development, on engagements from a few weeks to over a year."
           - "Clients included Fjord Foundry, where I drafted the core contracts for a liquidity bootstrapping protocol."
-          - Solidity · TypeScript · Ethereum
 
       - company: Olympus DAO
         position: Senior smart contract engineer · protocol team
@@ -45,7 +43,6 @@ cv:
         end_date: 2022
         highlights:
           - Core contract team for the second major release.
-          - Solidity · Ethereum
 
     open_source:
       - "Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own."
