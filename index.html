@@ -241,10 +241,28 @@ footer {
   margin: 0 0 1.7rem; font: 500 var(--step--1)/1 var(--mono);
   letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim);
 }
-/* official embed widget: keep the chrome free of stray outlines */
-#writing blockquote.twitter-tweet { border: 0 !important; outline: none !important; box-shadow: none !important; background: transparent !important; margin: 0; padding: 0; font: inherit; }
-#writing blockquote.twitter-tweet p { font: 400 var(--step--1)/1.6 var(--mono); color: var(--ink-dim); }
-#writing iframe { border: 0 !important; box-shadow: none !important; outline: none !important; }
+/* Writing: the pinned thread, rendered as a site-native card */
+.tweet {
+  margin: 0; padding: 1rem 1.1rem 1rem;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(to right, var(--accent-dim) 0 2px, transparent 2px);
+  display: grid; gap: .8rem;
+}
+.tweet-head { display: flex; align-items: center; gap: .6rem; }
+.tweet-avatar {
+  width: 2rem; height: 2rem; border-radius: 50%; flex: none;
+  outline: 1px solid var(--line); outline-offset: 1px;
+}
+.tweet-author { font: 600 .78rem/1.2 var(--mono); letter-spacing: .02em; color: var(--ink); }
+.tweet-when { margin-left: auto; font: 500 .72rem/1 var(--mono); color: var(--ink-faint); }
+.tweet-body { margin: 0; display: grid; gap: .65rem; }
+.tweet-body p { margin: 0; font: 400 .92rem/1.7 var(--mono); color: var(--ink-dim); }
+.tweet-link {
+  justify-self: start; font: 500 .76rem/1 var(--mono); letter-spacing: .04em;
+  color: var(--accent); text-decoration: none;
+}
+.tweet-link:hover { color: var(--accent-hover); text-decoration: underline; }
+@media (max-width: 34rem) { .tweet-when { display: none; } }
 
 /* the opening claim, one size up from the paragraph it introduces */
 .prose .lead {
@@ -430,7 +448,19 @@ a.quiet:hover strong { color: var(--ink); }
 
       <section id="writing" aria-labelledby="writing-h">
         <h2 class="label" id="writing-h">Writing</h2>
-        <blockquote class="twitter-tweet" data-theme="dark" data-border-color="transparent"><p lang="en" dir="ltr">🚨 I think I just cracked onchain historical state access for Ethereum smart contracts without ZK.<br><br>TLDR; You can recursively prove EIP-2935 precompile slots to verify any blockhash up until the fork that introduced EIP-2935.<br><br>Let me explain 👇</p>&mdash; clandestine.eth 🦇🔊 (@0xClandestine) <a href="https://x.com/0xClandestine/status/1949603763045470510?ref_src=twsrc%5Etfw">July 27, 2025</a></blockquote>
+        <figure class="tweet">
+          <figcaption class="tweet-head">
+            <img class="tweet-avatar" src="assets/avatar.jpg" alt="" width="32" height="32" decoding="async">
+            <span class="tweet-author">clandestine.eth</span>
+            <time class="tweet-when" datetime="2025-07-27">Jul 27, 2025</time>
+          </figcaption>
+          <blockquote class="tweet-body">
+            <p lang="en" dir="ltr">🚨 I think I just cracked onchain historical state access for Ethereum smart contracts without ZK.</p>
+            <p lang="en" dir="ltr">TLDR; You can recursively prove EIP-2935 precompile slots to verify any blockhash up until the fork that introduced EIP-2935.</p>
+            <p lang="en" dir="ltr">Let me explain 👇</p>
+          </blockquote>
+          <a class="tweet-link" href="https://x.com/0xClandestine/status/1949603763045470510" rel="noopener">View thread on X →</a>
+        </figure>
       </section>
 
     </main>
@@ -476,6 +506,5 @@ a.quiet:hover strong { color: var(--ink); }
   "address": { "@type": "PostalAddress", "addressLocality": "Austin", "addressRegion": "TX", "addressCountry": "US" }
 }
 </script>
-<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
