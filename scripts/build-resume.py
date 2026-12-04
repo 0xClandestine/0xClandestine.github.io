@@ -190,13 +190,22 @@ def build_private() -> None:
             project, _, contact = line.partition(" — ")
             if ": " in contact:
                 contact = contact.rsplit(": ", 1)[0].strip()
+            # Split "Name, handle" across two lines (name first, handle right-aligned)
+            name_part, sep, handle = contact.partition(", ")
+            date = f"{name_part}\n{handle}" if sep else contact
             entries.append({
                 "name": project.strip(),
-                "summary": contact.strip(),
+                "date": date,
             })
         if ref_note:
             entries.append({"name": f"*{ref_note}*"})
         cv["sections"]["references"] = entries
+        # References render as right-aligned rows (project left, contact right)
+        design = public.setdefault("design", {})
+        entries_design = design.setdefault("entries", {})
+        entries_design["date_and_location_width"] = "4.5cm"
+        sections_design = design.setdefault("sections", {})
+        sections_design["space_between_regular_entries"] = "0.6em"
 
     # Order: summary, experience, education, awards, open_source, tools, references
     order = ["summary", "experience", "education", "awards",
