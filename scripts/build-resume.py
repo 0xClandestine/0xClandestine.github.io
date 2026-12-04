@@ -197,7 +197,7 @@ def build_private() -> None:
                 handle = f"{handle_match.group(2)}: {handle_match.group(1)}"
             date = f"{name_part}\n{handle}" if sep else contact
             entries.append({
-                "name": project.strip(),
+                "name": f"**{project.strip()}**",
                 "date": date,
             })
         cv["sections"]["references"] = entries
@@ -207,6 +207,13 @@ def build_private() -> None:
         entries_design["date_and_location_width"] = "4.5cm"
         sections_design = design.setdefault("sections", {})
         sections_design["space_between_regular_entries"] = "0.6em"
+        # Normal entries render the name verbatim so markdown bold can live in
+        # the .env data (project names bold, anything else regular)
+        templates = design.setdefault("templates", {})
+        templates["normal_entry"] = {
+            "main_column": "NAME\nSUMMARY\nHIGHLIGHTS",
+            "date_and_location_column": "DATE",
+        }
 
     # Order: summary, experience, education, awards, open_source, tools, references
     order = ["summary", "experience", "education", "awards",
