@@ -62,9 +62,9 @@ design:
   theme: engineeringclassic
   colors:
     body: rgb(58, 53, 49)
-    name: rgb(204, 88, 0)
-    headline: rgb(204, 88, 0)
-    connections: rgb(204, 88, 0)
-    section_titles: rgb(204, 88, 0)
-    links: rgb(204, 88, 0)
+    name: rgb(0, 79, 144)
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
 
