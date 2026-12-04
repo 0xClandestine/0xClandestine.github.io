@@ -111,6 +111,7 @@ def build_private() -> None:
     degree = env.get("PRIVATE_EDUCATION_DEGREE", "").strip()
     dates = env.get("PRIVATE_EDUCATION_DATES", "").strip()
     award = env.get("PRIVATE_AWARDS", "").strip()
+    references = env.get("PRIVATE_REFERENCES", "").strip()
 
     missing = [k for k, v in {
         "PRIVATE_NAME": name, "PRIVATE_EMAIL": email, "PRIVATE_CITY": city,
@@ -159,9 +160,21 @@ def build_private() -> None:
             "main_column": "**INSTITUTION**, DEGREE\nSUMMARY\nHIGHLIGHTS",
         }
 
+    # References fit on one page: tighten the vertical margins (private only)
+    design = public.setdefault("design", {})
+    page = design.setdefault("page", {})
+    page["top_margin"] = "0.5in"
+    page["bottom_margin"] = "0.5in"
+
     # Awards
     if award:
         cv["sections"]["awards"] = [award]
+
+    # References — private only; never on the public resume
+    if references:
+        cv["sections"]["references"] = [
+            ref.strip() for ref in references.split(";") if ref.strip()
+        ]
 
     OUT_DIR.mkdir(exist_ok=True)
     with open(MERGED, "w") as f:
