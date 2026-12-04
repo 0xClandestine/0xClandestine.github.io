@@ -113,6 +113,7 @@ def build_private() -> None:
     award = env.get("PRIVATE_AWARDS", "").strip()
     award_year = env.get("PRIVATE_AWARDS_YEAR", "").strip()
     references = env.get("PRIVATE_REFERENCES", "").strip()
+    ref_note = env.get("PRIVATE_REFERENCES_NOTE", "").strip()
 
     missing = [k for k, v in {
         "PRIVATE_NAME": name, "PRIVATE_EMAIL": email, "PRIVATE_CITY": city,
@@ -181,9 +182,18 @@ def build_private() -> None:
 
     # References — private only; never on the public resume
     if references:
-        cv["sections"]["references"] = [
-            ref.strip() for ref in references.split(";") if ref.strip()
-        ]
+        entries = [ref.strip() for ref in references.split(";") if ref.strip()]
+        formatted = []
+        for line in entries:
+            # bold the project ("Olympus DAO — Indigo"), keep the rest as-is
+            if " — " in line:
+                head, _, rest = line.partition(" — ")
+                formatted.append(f"**{head}** — {rest}")
+            else:
+                formatted.append(line)
+        if ref_note:
+            formatted.append(f"*{ref_note}*")
+        cv["sections"]["references"] = formatted
 
     # Order: summary, experience, education, awards, open_source, tools, references
     order = ["summary", "experience", "education", "awards",
