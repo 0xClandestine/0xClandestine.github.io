@@ -52,7 +52,7 @@ cv:
         details: "Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX"
 
 design:
-  theme: engineeringresumes
+  theme: sb2nov
   colors:
     body: rgb(58, 53, 49)
     name: rgb(0, 79, 144)
