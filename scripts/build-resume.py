@@ -113,7 +113,6 @@ def build_private() -> None:
     award = env.get("PRIVATE_AWARDS", "").strip()
     award_year = env.get("PRIVATE_AWARDS_YEAR", "").strip()
     references = env.get("PRIVATE_REFERENCES", "").strip()
-    ref_note = env.get("PRIVATE_REFERENCES_NOTE", "").strip()
 
     missing = [k for k, v in {
         "PRIVATE_NAME": name, "PRIVATE_EMAIL": email, "PRIVATE_CITY": city,
@@ -192,13 +191,15 @@ def build_private() -> None:
                 contact = contact.rsplit(": ", 1)[0].strip()
             # Split "Name, handle" across two lines (name first, handle right-aligned)
             name_part, sep, handle = contact.partition(", ")
+            # "@handle (Network)" → "Network: @handle"
+            handle_match = re.match(r"^(\S+)\s*\(([^)]+)\)\s*$", handle)
+            if handle_match:
+                handle = f"{handle_match.group(2)}: {handle_match.group(1)}"
             date = f"{name_part}\n{handle}" if sep else contact
             entries.append({
                 "name": project.strip(),
                 "date": date,
             })
-        if ref_note:
-            entries.append({"name": f"*{ref_note}*"})
         cv["sections"]["references"] = entries
         # References render as right-aligned rows (project left, contact right)
         design = public.setdefault("design", {})
