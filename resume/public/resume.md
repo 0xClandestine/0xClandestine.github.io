@@ -7,15 +7,9 @@
 
 
 # Summary
-I enjoy making computers do less work.
+Self-taught engineer with nearly 7 years of professional experience building and shipping production Ethereum smart contracts. Business degree, no CS background — learned to program the hard way (pre-AI Stack Overflow and docs era) by automating my own trading systems, then moved on-chain when I wanted the same guarantees with Uniswap and early DeFi.
 
-I'm self-taught: business degree, no CS background. I learned to program between lectures, from Stack Overflow and docs, in the pre-AI era — so you had to actually figure things out. The entry point was a personal project, automating my trading portfolio to cut risk.
-
-Solidity clicked when I wanted the same on-chain — with Uniswap, Sushi and the early dapps. There's no other place where a program is like this: anyone can publish an app that no one can shut down from the outside, and it stays up long after its authors move on. It keeps pulling me back — I'm in love with Ethereum.
-
-When gas got expensive, bad design meant an unusable app, so I went deep on optimization — which pulled me into the fundamentals of computer science. You can't optimize primitives you don't understand.
-
-Some contracts I've written have held billions in deposits at their peak, without loss of funds. The work hasn't changed: design the protocol, then write code that stays correct while real money moves through it.
+I've written and audited contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. Gas costs forced me deep into optimization and computer science fundamentals; I enjoy making computers do less work.
 
 # Experience
 ## **EigenLayer**, Senior smart contract engineer · protocol team
