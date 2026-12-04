@@ -111,6 +111,7 @@ def build_private() -> None:
     degree = env.get("PRIVATE_EDUCATION_DEGREE", "").strip()
     dates = env.get("PRIVATE_EDUCATION_DATES", "").strip()
     award = env.get("PRIVATE_AWARDS", "").strip()
+    award_year = env.get("PRIVATE_AWARDS_YEAR", "").strip()
     references = env.get("PRIVATE_REFERENCES", "").strip()
 
     missing = [k for k, v in {
@@ -118,6 +119,7 @@ def build_private() -> None:
         "PRIVATE_STATE": state, "PRIVATE_EDUCATION_SCHOOL": school,
         "PRIVATE_EDUCATION_DEGREE": degree,
         "PRIVATE_EDUCATION_DATES": dates, "PRIVATE_AWARDS": award,
+        "PRIVATE_AWARDS_YEAR": award_year,
     }.items() if not v]
     if missing:
         sys.exit("missing in .env: " + ", ".join(missing))
@@ -169,9 +171,12 @@ def build_private() -> None:
     typography = design.setdefault("typography", {})
     typography["line_spacing"] = "0.4em"
 
-    # Awards
+    # Awards — render like the other dated entries: title on the left, year right
     if award:
-        cv["sections"]["awards"] = [award]
+        cv["sections"]["awards"] = [{
+            "name": award,
+            "date": int(award_year) if award_year.isdigit() else award_year,
+        }]
 
     # References — private only; never on the public resume
     if references:
