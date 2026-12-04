@@ -289,21 +289,6 @@ footer {
 .prose p { max-width: none; color: var(--ink-dim); margin: 0 0 1.05rem; }
 .prose p:last-child { margin-bottom: 0; }
 
-/* the totals strip: the only place numbers appear without a repo name */
-.stats {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.4rem 1.2rem; margin: 0 0 2.2rem;
-}
-.stat b {
-  display: block; font: 600 clamp(1.1rem, 1rem + .35vw, 1.35rem)/1 var(--mono);
-  letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums;
-}
-.stat span {
-  display: block; margin-top: .4rem;
-  font: 500 var(--step--1)/1.3 var(--mono); letter-spacing: .1em;
-  text-transform: uppercase; color: var(--ink-faint);
-}
-
 /* the contribution record: totals only, for now */
 .prs-note { margin: 0; font-size: var(--step--1); line-height: 1.6; color: var(--ink-faint); }
 
@@ -407,17 +392,10 @@ a.quiet:hover strong { color: var(--ink); }
 
         <p class="prs-lead">
           Everything since 2020, in <strong>126 repositories</strong> — <strong>198</strong> pull
-          requests merged into 71 I don't own.
+          requests merged into 71 I don't own: <strong>293</strong> merged PRs,
+          <strong>448</strong> PRs opened, <strong>287</strong> reviews, <strong>84</strong> issues,
+          <strong>2,315</strong> commits, and <strong>1,062</strong> private work.
         </p>
-
-        <div class="stats">
-          <div class="stat"><b>293</b><span>merged PRs</span></div>
-          <div class="stat"><b>448</b><span>PRs opened</span></div>
-          <div class="stat"><b>287</b><span>reviews</span></div>
-          <div class="stat"><b>84</b><span>issues</span></div>
-          <div class="stat"><b>2,315</b><span>commits</span></div>
-          <div class="stat"><b>1,062</b><span>private work</span></div>
-        </div>
 
         <p class="prs-note">
           Olympus DAO predates this account. Private work is never broken down.

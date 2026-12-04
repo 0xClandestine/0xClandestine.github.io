@@ -6,7 +6,7 @@
 
 cv:
   name: 0xclandestine
-  headline: Smart Contracts and Local AI Kernels
+  headline: Smart Contracts and Local AI
   location: Austin, TX
   email: optimizestuff@proton.me
   social_networks:
@@ -45,8 +45,7 @@ cv:
           - Core contract team for the second major release.
 
     open_source:
-      - "Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own."
-      - "293 merged PRs · 448 PRs opened · 287 reviews · 84 issues · 2,315 commits · 1,062 private work"
+      - "Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own: **293** merged PRs, **448** PRs opened, **287** reviews, **84** issues, **2,315** commits, and **1,062** private work."
 
     tools:
       - label: "Stack"
@@ -61,4 +60,3 @@ design:
     connections: rgb(0, 79, 144)
     section_titles: rgb(0, 79, 144)
     links: rgb(0, 79, 144)
-

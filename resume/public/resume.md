@@ -47,9 +47,7 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 
 # Open Source
-Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own.
-
-293 merged PRs · 448 PRs opened · 287 reviews · 84 issues · 2,315 commits · 1,062 private work
+Everything since 2020, in **126 repositories** — **198** pull requests merged into 71 I don't own: **293** merged PRs, **448** PRs opened, **287** reviews, **84** issues, **2,315** commits, and **1,062** private work.
 
 # Tools
 **Stack:** Solidity · TypeScript · Ethereum · EVM · Metal · Rust · Apple MLX
