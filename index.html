@@ -242,6 +242,8 @@ footer {
   letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim);
 }
 /* Writing: the pinned thread, rendered as a site-native card */
+#writing { display: grid; gap: 1.4rem; }
+#writing .label { margin-bottom: 0; }
 .tweet {
   margin: 0; padding: 1rem 1.1rem 1rem;
   border: 1px solid var(--line); border-radius: var(--radius);
@@ -257,6 +259,11 @@ footer {
 .tweet-when { margin-left: auto; font: 500 .72rem/1 var(--mono); color: var(--ink-faint); }
 .tweet-body { margin: 0; display: grid; gap: .65rem; }
 .tweet-body p { margin: 0; font: 400 .92rem/1.7 var(--mono); color: var(--ink-dim); }
+.tweet-img {
+  display: block; width: 100%; height: auto; max-height: 30rem;
+  object-fit: contain; background: #000;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
 .tweet-link {
   justify-self: start; font: 500 .76rem/1 var(--mono); letter-spacing: .04em;
   color: var(--accent); text-decoration: none;
@@ -460,6 +467,20 @@ a.quiet:hover strong { color: var(--ink); }
             <p lang="en" dir="ltr">Let me explain 👇</p>
           </blockquote>
           <a class="tweet-link" href="https://x.com/0xClandestine/status/1949603763045470510" rel="noopener">View thread on X →</a>
+        </figure>
+
+        <figure class="tweet">
+          <figcaption class="tweet-head">
+            <img class="tweet-avatar" src="assets/avatar.jpg" alt="" width="32" height="32" decoding="async">
+            <span class="tweet-author">clandestine.eth</span>
+            <time class="tweet-when" datetime="2025-08-15">Aug 15, 2025</time>
+          </figcaption>
+          <blockquote class="tweet-body">
+            <p lang="en" dir="ltr">Found an interesting optimization for some specific use cases: Parallel arithmetic using lanewise ops on packed slots in constant time, no need for unpacking/repacking.</p>
+            <p lang="en" dir="ltr">If none that made sense, keep reading 🧵</p>
+          </blockquote>
+          <img class="tweet-img" src="assets/lanewise-ops.jpg" alt="Solidity source for parallel lanewise addition and subtraction on packed slots" width="1560" height="1732" decoding="async">
+          <a class="tweet-link" href="https://x.com/0xClandestine/status/1956374086868689036" rel="noopener">View thread on X →</a>
         </figure>
       </section>
 
