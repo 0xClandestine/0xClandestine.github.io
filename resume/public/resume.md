@@ -18,13 +18,9 @@ When gas got expensive, bad design meant an unusable app, so I went deep on opti
 Some contracts I've written have held billions in deposits at their peak, without loss of funds. The work hasn't changed: design the protocol, then write code that stays correct while real money moves through it.
 
 # Experience
-## **EigenLayer**, Senior smart contract engineer · protocol team
+## **Senior smart contract engineer · protocol team**, EigenLayer
 
 2024 – 2026
-
-
-
-2 years
 
 - Core contract team across many major protocol releases.
 
@@ -34,13 +30,9 @@ Some contracts I've written have held billions in deposits at their peak, withou
 
 
 
-## **Contracting business**, Smart contract consulting & development · owner
+## **Smart contract consulting & development · owner**, Contracting business
 
 2022 – 2024
-
-
-
-2 years
 
 - Ran a contracting business offering smart contract consulting and hands-on development, on engagements from a few weeks to over a year.
 
@@ -50,13 +42,9 @@ Some contracts I've written have held billions in deposits at their peak, withou
 
 
 
-## **Olympus DAO**, Senior smart contract engineer · protocol team
+## **Senior smart contract engineer · protocol team**, Olympus DAO
 
 2021 – 2022
-
-
-
-1 year
 
 - Core contract team for the second major release.
 
