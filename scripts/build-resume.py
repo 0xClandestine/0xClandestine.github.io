@@ -189,36 +189,25 @@ def build_private() -> None:
             project, _, contact = line.partition(" — ")
             if ": " in contact:
                 contact = contact.rsplit(": ", 1)[0].strip()
-            # Split "Name, handle"; "@handle (Network)" → "Network: @handle"
+            # Split "Name, handle"; wrap Name bold, Project italic
             person, sep, handle = contact.partition(", ")
+            # Plain email → **Email:** <link>; "@handle (Network)" → **Network:** @handle
             if "@" in handle and not handle.startswith("@"):
-                handle = f"**Email:** {handle}"
-            handle_match = re.match(r"^(\S+)\s*\(([^)]+)\)\s*$", handle)
-            if handle_match:
-                handle = f"**{handle_match.group(2)}:** {handle_match.group(1)}"
-            if sep:
-                entries.append({
-                    "name": f"**{project.strip()}** — {person}",
-                    "date": handle,
-                })
+                handle = f"**Email:** [{handle}](mailto:{handle})"
             else:
-                entries.append({
-                    "name": f"**{project.strip()}**",
-                    "date": contact,
-                })
+                handle_match = re.match(r"^(\S+)\s*\(([^)]+)\)\s*$", handle)
+                if handle_match:
+                    handle = f"**{handle_match.group(2)}:** {handle_match.group(1)}"
+            bullet = (
+                f"**{person}**, *{project.strip()}*, {handle}"
+                if sep
+                else f"**{project.strip()}**, {handle}"
+            )
+            entries.append({"bullet": bullet})
         cv["sections"]["references"] = entries
-        # References render as rows (project left, contact right) with a left-aligned
-        # info column so "Telegram:" / "Email:" prefixes line up
-        design = public.setdefault("design", {})
-        entries_design = design.setdefault("entries", {})
-        entries_design["date_and_location_width"] = "6.5cm"
-        entries_design["space_between_columns"] = "0.8em"
-        typography = design.setdefault("typography", {})
-        typography["date_and_location_column_alignment"] = "left"
-        sections_design = design.setdefault("sections", {})
-        sections_design["space_between_regular_entries"] = "0.6em"
         # Normal entries render the name verbatim so markdown bold can live in
-        # the .env data (project names bold, anything else regular)
+        # the .env data (award name bold, anything else regular)
+        design = public.setdefault("design", {})
         templates = design.setdefault("templates", {})
         templates["normal_entry"] = {
             "main_column": "NAME\nSUMMARY\nHIGHLIGHTS",
