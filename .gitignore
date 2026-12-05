@@ -1,1 +1,6 @@
 .shots/
+resume/private/
+resume/public/rendercv_output/
+
+# Local DOX — never commit or push
+.env

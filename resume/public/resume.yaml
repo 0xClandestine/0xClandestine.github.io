@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=https://github.com/rendercv/rendercv/blob/main/schema.json?raw=true
+
+# The resume's single source of truth. Edit this file and re-render with:
+#   rendercv render resume/public/resume.yaml \
+#     --pdf-path resume.pdf --html-path resume.html --markdown-path resume.md
+
+cv:
+  name: 0xclandestine
+  headline: Smart Contracts and Local AI
+  location: Austin, TX
+  email: optimizestuff@proton.me
+  social_networks:
+    - network: GitHub
+      username: 0xclandestine
+    - network: X
+      username: 0xClandestine
+
+  sections:
+    summary:
+      - "I enjoy making computers do less work."
+      - "Self-taught smart contract engineer with over 6 years of production Ethereum experience. Business degree, no CS background — taught myself to program by building trading systems that managed real risk, then moved on-chain for the same guarantees with Uniswap and early DeFi."
+      - "I've written contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. I regularly contribute to open-source projects including Solady, OpenZeppelin, Foundry, and others."
+
+    experience:
+      - company: EigenLayer
+        position: Senior Smart Contract Engineer · Protocol Team
+        start_date: 2024
+        end_date: 2026
+        highlights:
+          - "Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase, while the protocol held peak TVL in the tens of billions."
+          - "Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors."
+          - "Shifted into agentic research and optimization: helped optimize inference deployments for [Darkbloom](https://darkbloom.ai/), pitched the original idea for [Yukon](https://yukon.org/), and helped orchestrate research competitions."
+
+      - company: Contracting business
+        position: Smart Contract Consulting & Development · Owner
+        start_date: 2022
+        end_date: 2024
+        highlights:
+          - "Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year."
+          - "Clients included Fjord Foundry, Witness Co, CoinRoutes, and others."
+
+      - company: Olympus DAO
+        position: Senior Smart Contract Engineer · Protocol Team
+        start_date: 2021
+        end_date: 2022
+        highlights:
+          - "Core contract team for the second major release: rewrote the original protocol from the ground up to improve UX, gas efficiency, and overall maintainability."
+          - "Regularly built periphery contracts that enabled ecosystem integrations and expanded protocol usability."
+
+design:
+  theme: engineeringresumes
+  colors:
+    body: rgb(58, 53, 49)
+    name: rgb(0, 0, 0)
+    headline: rgb(0, 0, 0)
+    connections: rgb(0, 0, 0)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 0, 0)
+  entries:
+    short_second_row: true
+  templates:
+    education_entry:
+      date_and_location_column: "LOCATION\nDATE"
+    normal_entry:
+      date_and_location_column: "LOCATION\nDATE"
+    experience_entry:
+      date_and_location_column: "LOCATION\nDATE"

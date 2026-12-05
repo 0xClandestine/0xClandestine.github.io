@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>0xclandestine — Ethereum contracts, MLX GPU kernels</title>
-<meta name="description" content="0xclandestine: smart contract engineer (~7 years of Ethereum) working on GPU kernels with Apple MLX.">
+<title>0xclandestine — Smart Contracts and Local AI</title>
+<meta name="description" content="0xclandestine: smart contract engineer (over 6 years of Ethereum) working on GPU kernels with Apple MLX.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="assets/fonts/plex-mono-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,15 +16,15 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="0xclandestine">
-<meta property="og:description" content="~7 years of Ethereum. ~1.5 years of AI GPU kernels in Apple MLX.">
+<meta property="og:description" content="Over 6 years of Ethereum. ~1.5 years of AI GPU kernels in Apple MLX.">
 <meta property="og:image" content="assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="0xclandestine — Ethereum contracts, MLX GPU kernels">
+<meta property="og:image:alt" content="0xclandestine — Smart Contracts and Local AI">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@0xclandestine">
 <meta name="twitter:title" content="0xclandestine">
-<meta name="twitter:description" content="~7 years of Ethereum. ~1.5 years of GPU kernels in Apple MLX.">
+<meta name="twitter:description" content="Over 6 years of Ethereum. ~1.5 years of GPU kernels in Apple MLX.">
 <meta name="twitter:image" content="assets/og.png">
 
 <style>
@@ -77,7 +77,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--paper); }
-.rail, .label, .tag, .tl-when, .tl-role, .term, .colophon, footer,
+.rail, .label, .tl-when, .tl-role, .term, .colophon, footer,
 h1, .kicker, .avail, .contact { font-feature-settings: "zero" 1, "tnum" 1; }
 body {
   margin: 0;
@@ -241,6 +241,36 @@ footer {
   margin: 0 0 1.7rem; font: 500 var(--step--1)/1 var(--mono);
   letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim);
 }
+/* Writing: the pinned thread, rendered as a site-native card */
+#writing { display: grid; gap: 1.4rem; }
+#writing .label { margin-bottom: 0; }
+.tweet {
+  margin: 0; padding: 1rem 1.1rem 1rem;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(to right, var(--accent-dim) 0 2px, transparent 2px);
+  display: grid; gap: .8rem;
+}
+.tweet-head { display: flex; align-items: center; gap: .6rem; }
+.tweet-avatar {
+  width: 2rem; height: 2rem; border-radius: 50%; flex: none;
+  outline: 1px solid var(--line); outline-offset: 1px;
+}
+.tweet-author { font: 600 .78rem/1.2 var(--mono); letter-spacing: .02em; color: var(--ink); }
+.tweet-when { margin-left: auto; font: 500 .72rem/1 var(--mono); color: var(--ink-faint); }
+.tweet-body { margin: 0; display: grid; gap: .65rem; }
+.tweet-body p { margin: 0; font: 400 .92rem/1.7 var(--mono); color: var(--ink-dim); }
+.tweet-img {
+  display: block; width: 100%; height: auto; max-height: 30rem;
+  object-fit: contain; background: #000;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.tweet-link {
+  justify-self: start; font: 500 .76rem/1 var(--mono); letter-spacing: .04em;
+  color: var(--accent); text-decoration: none;
+}
+.tweet-link:hover { color: var(--accent-hover); text-decoration: underline; }
+@media (max-width: 34rem) { .tweet-when { display: none; } }
+
 /* the opening claim, one size up from the paragraph it introduces */
 .prose .lead {
   font: 600 clamp(1.06rem, 1.02rem + .2vw, 1.18rem)/1.45 var(--sans);
@@ -258,31 +288,6 @@ footer {
 
 .prose p { max-width: none; color: var(--ink-dim); margin: 0 0 1.05rem; }
 .prose p:last-child { margin-bottom: 0; }
-
-/* the totals strip: the only place numbers appear without a repo name */
-.stats {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.4rem 1.2rem; margin: 0 0 2.2rem;
-}
-.stat b {
-  display: block; font: 600 clamp(1.1rem, 1rem + .35vw, 1.35rem)/1 var(--mono);
-  letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums;
-}
-.stat span {
-  display: block; margin-top: .4rem;
-  font: 500 var(--step--1)/1.3 var(--mono); letter-spacing: .1em;
-  text-transform: uppercase; color: var(--ink-faint);
-}
-
-/* the contribution record: totals only, for now */
-.prs-note { margin: 0; font-size: var(--step--1); line-height: 1.6; color: var(--ink-faint); }
-
-
-.stack { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
-.tag {
-  font: var(--step--1)/1 var(--mono); color: var(--ink-dim);
-  border: 1px solid var(--line); border-radius: 2px; padding: .2rem .4rem;
-}
 
 .tl { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.7rem; }
 .tl-item { display: grid; gap: .15rem 1.6rem; }
@@ -318,7 +323,7 @@ a.quiet:hover strong { color: var(--ink); }
   <aside class="rail" aria-labelledby="name">
     <div class="rail-top">
       <img class="avatar" src="assets/avatar.jpg" alt="" width="96" height="96" decoding="async">
-      <p class="kicker">Ethereum X Local&nbsp;AI</p>
+      <p class="kicker">Smart Contracts X Local&nbsp;AI</p>
       <h1 id="name"><span class="z">0x</span>clandestine</h1>
       <div class="rail-act">
         <a class="primary" href="mailto:optimizestuff@proton.me">Email me</a>
@@ -345,27 +350,9 @@ a.quiet:hover strong { color: var(--ink); }
         <h2 class="label" id="about-h">About</h2>
         <div class="prose">
           <p class="lead">I enjoy making computers do less work.</p>
+          <p>Self-taught smart contract engineer with over 6 years of production Ethereum experience. Business degree, no CS background — taught myself to program by building trading systems that managed real risk, then moved on-chain for the same guarantees with Uniswap and early DeFi.</p>
           <p>
-            I'm <strong>self-taught</strong>: business degree, no CS background. I learned to
-            program between lectures from Stack Overflow and docs — in the
-            <span class="term">pre-AI</span> era, so you had to actually
-            <em>figure things out</em>. The entry point was a personal project, automating my
-            trading portfolio to cut risk.
-          </p>
-          <p>
-            <span class="term">Solidity</span> clicked when I wanted the same on-chain, with
-            Uniswap, Sushi and the early dapps. That's the real appeal of Ethereum: anyone can
-            build a censorship-resistant app that, done properly, lasts.
-          </p>
-          <p>
-            When <span class="term">gas</span> got expensive, bad design meant an unusable app,
-            so I went deep on optimization — which pulled me into the fundamentals of computer
-            science. <strong>You can't optimize primitives you don't understand.</strong>
-          </p>
-          <p>
-            Some contracts I've written have held <strong class="big">billions</strong> in
-            deposits at their peak, without loss of funds. The work hasn't changed: design the
-            protocol, then write code that stays correct while real money moves through it.
+            I've written contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. I regularly contribute to open-source projects including Solady, OpenZeppelin, Foundry, and others.
           </p>
         </div>
       </section>
@@ -376,26 +363,23 @@ a.quiet:hover strong { color: var(--ink); }
           <li class="tl-item">
             <p class="tl-when"><time datetime="2024">2024</time><span class="to">–</span><time datetime="2026">2026</time></p>
             <div class="tl-what">
-              <h3><a class="quiet" href="https://eigenlabs.org/">EigenLayer</a><span class="tl-role">Senior smart contract engineer · protocol team</span></h3>
-              <p>Core contract team across many major protocol releases. When the term <span class="term">&ldquo;autoresearch&rdquo;</span> was coined I shifted my focus into agentic research and optimization, ultimately helping to create <a class="quiet" href="https://darkbloom.ai/"><strong>Darkbloom</strong></a> and <a class="quiet" href="https://yukon.org/"><strong>Yukon</strong></a>.</p>
-              <div class="stack"><span class="tag">Solidity</span><span class="tag">EVM</span><span class="tag">Ethereum</span><span class="tag">Metal</span><span class="tag">Rust</span></div>
-            </div>
+              <h3><a class="quiet" href="https://eigenlabs.org/">EigenLayer</a><span class="tl-role">Senior Smart Contract Engineer · Protocol Team</span></h3>
+              <p>Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase, while the protocol held peak TVL in the tens of billions. Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors. Shifted into agentic research and optimization: helped optimize inference deployments for <a class="quiet" href="https://darkbloom.ai/"><strong>Darkbloom</strong></a>, pitched the original idea for <a class="quiet" href="https://yukon.org/"><strong>Yukon</strong></a>, and helped orchestrate research competitions.</p>
+              </div>
           </li>
           <li class="tl-item">
             <p class="tl-when"><time datetime="2022">2022</time><span class="to">–</span><time datetime="2024">2024</time></p>
             <div class="tl-what">
-              <h3>Contracting business<span class="tl-role">Smart contract consulting &amp; development · owner</span></h3>
-              <p>Ran a contracting business offering smart contract consulting and hands-on development, on engagements from a few weeks to over a year. Clients included <a class="quiet" href="https://fjordfoundry.com/"><strong>Fjord&nbsp;Foundry</strong></a>, where I drafted the core contracts for a liquidity bootstrapping protocol.</p>
-              <div class="stack"><span class="tag">Solidity</span><span class="tag">TypeScript</span><span class="tag">Ethereum</span></div>
-            </div>
+              <h3>Contracting business<span class="tl-role">Smart Contract Consulting &amp; Development · Owner</span></h3>
+              <p>Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year. Clients included <a class="quiet" href="https://fjordfoundry.com/"><strong>Fjord&nbsp;Foundry</strong></a>, Witness&nbsp;Co, CoinRoutes, and others.</p>
+              </div>
           </li>
           <li class="tl-item">
             <p class="tl-when"><time datetime="2021">2021</time><span class="to">–</span><time datetime="2022">2022</time></p>
             <div class="tl-what">
-              <h3>Olympus DAO<span class="tl-role">Senior smart contract engineer · protocol team</span></h3>
-              <p>Core contract team for the second major release.</p>
-              <div class="stack"><span class="tag">Solidity</span><span class="tag">Ethereum</span></div>
-            </div>
+              <h3>Olympus DAO<span class="tl-role">Senior Smart Contract Engineer · Protocol Team</span></h3>
+              <p>Core contract team for the second major release: rewrote the original protocol from the ground up to improve UX, gas efficiency, and overall maintainability. Regularly built periphery contracts that enabled ecosystem integrations and expanded protocol usability.</p>
+              </div>
           </li>
         </ol>
       </section>
@@ -404,22 +388,58 @@ a.quiet:hover strong { color: var(--ink); }
         <h2 class="label" id="open-source-h">Open source work</h2>
 
         <p class="prs-lead">
-          Everything since 2020, in <strong>126 repositories</strong> — <strong>198</strong> pull
-          requests merged into 71 I don't own.
+          Active open-source contributor since 2020. I've contributed to projects including
+          <strong>Solady</strong>, <strong>OpenZeppelin</strong>, and <strong>Foundry</strong>, along with
+          hundreds of pull requests, reviews, and commits across both public and private repositories.
         </p>
+      </section>
 
-        <div class="stats">
-          <div class="stat"><b>293</b><span>merged PRs</span></div>
-          <div class="stat"><b>448</b><span>PRs opened</span></div>
-          <div class="stat"><b>287</b><span>reviews</span></div>
-          <div class="stat"><b>84</b><span>issues</span></div>
-          <div class="stat"><b>2,315</b><span>commits</span></div>
-          <div class="stat"><b>1,062</b><span>private work</span></div>
-        </div>
 
-        <p class="prs-note">
-          Olympus DAO predates this account. Private work is never broken down.
-        </p>
+      <section id="writing" aria-labelledby="writing-h">
+        <h2 class="label" id="writing-h">Writing</h2>
+        <figure class="tweet">
+          <figcaption class="tweet-head">
+            <img class="tweet-avatar" src="assets/avatar.jpg" alt="" width="32" height="32" decoding="async">
+            <span class="tweet-author">clandestine.eth</span>
+            <time class="tweet-when" datetime="2025-07-06">Jul 6, 2025</time>
+          </figcaption>
+          <blockquote class="tweet-body">
+            <p lang="en" dir="ltr">1) Optimistic Keepers:</p>
+            <p lang="en" dir="ltr">Jobs pay recurring rewards for scheduled calls.</p>
+            <p lang="en" dir="ltr">Keepers bond to opt in and call the function directly (no additional gas overhead).</p>
+            <p lang="en" dir="ltr">If late, anyone can dispute (bonded to prevent DoS).</p>
+            <p lang="en" dir="ltr">Keepers defend with blockhash tx inclusion proofs.</p>
+          </blockquote>
+          <a class="tweet-link" href="https://x.com/0xClandestine/status/1941876920590741874" rel="noopener">View thread on X →</a>
+        </figure>
+
+        <figure class="tweet">
+          <figcaption class="tweet-head">
+            <img class="tweet-avatar" src="assets/avatar.jpg" alt="" width="32" height="32" decoding="async">
+            <span class="tweet-author">clandestine.eth</span>
+            <time class="tweet-when" datetime="2025-07-27">Jul 27, 2025</time>
+          </figcaption>
+          <blockquote class="tweet-body">
+            <p lang="en" dir="ltr">🚨 I think I just cracked onchain historical state access for Ethereum smart contracts without ZK.</p>
+            <p lang="en" dir="ltr">TLDR; You can recursively prove EIP-2935 precompile slots to verify any blockhash up until the fork that introduced EIP-2935.</p>
+            <p lang="en" dir="ltr">Let me explain 👇</p>
+          </blockquote>
+          <a class="tweet-link" href="https://x.com/0xClandestine/status/1949603763045470510" rel="noopener">View thread on X →</a>
+        </figure>
+
+        <figure class="tweet">
+          <figcaption class="tweet-head">
+            <img class="tweet-avatar" src="assets/avatar.jpg" alt="" width="32" height="32" decoding="async">
+            <span class="tweet-author">clandestine.eth</span>
+            <time class="tweet-when" datetime="2025-08-15">Aug 15, 2025</time>
+          </figcaption>
+          <blockquote class="tweet-body">
+            <p lang="en" dir="ltr">Found an interesting optimization for some specific use cases: Parallel arithmetic using lanewise ops on packed slots in constant time, no need for unpacking/repacking.</p>
+            <p lang="en" dir="ltr">If none that made sense, keep reading 🧵</p>
+          </blockquote>
+          <img class="tweet-img" src="assets/lanewise-ops.jpg" alt="Solidity source for parallel lanewise addition and subtraction on packed slots" width="1560" height="1732" decoding="async">
+          <a class="tweet-link" href="https://x.com/0xClandestine/status/1956374086868689036" rel="noopener">View thread on X →</a>
+        </figure>
       </section>
 
     </main>
