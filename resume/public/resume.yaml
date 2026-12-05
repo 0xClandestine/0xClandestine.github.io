@@ -27,9 +27,9 @@ cv:
         start_date: 2024
         end_date: 2026
         highlights:
-          - "Core contract team across major protocol releases, including the **highly complex slashing upgrade** on a large, mature codebase, while the protocol held **peak TVL in the tens of billions**."
+          - "Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase, while the protocol held peak TVL in the tens of billions."
           - "Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors."
-          - "Shifted into **agentic research and optimization**: helped optimize inference deployments for [Darkbloom](https://darkbloom.ai/), pitched the original idea for [Yukon](https://yukon.org/), and helped orchestrate research competitions."
+          - "Shifted into agentic research and optimization: helped optimize inference deployments for [Darkbloom](https://darkbloom.ai/), pitched the original idea for [Yukon](https://yukon.org/), and helped orchestrate research competitions."
 
       - company: Contracting business
         position: Smart Contract Consulting & Development · Owner
@@ -37,15 +37,15 @@ cv:
         end_date: 2024
         highlights:
           - "Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year."
-          - "Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), **Witness Co**, **CoinRoutes**, and others."
+          - "Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), Witness Co, CoinRoutes, and others."
 
       - company: Olympus DAO
         position: Senior Smart Contract Engineer · Protocol Team
         start_date: 2021
         end_date: 2022
         highlights:
-          - "Core contract team for the second major release: **rewrote the original protocol from the ground up** to improve UX, gas efficiency, and overall maintainability."
-          - "Regularly built **periphery contracts** that enabled ecosystem integrations and expanded protocol usability."
+          - "Core contract team for the second major release: rewrote the original protocol from the ground up to improve UX, gas efficiency, and overall maintainability."
+          - "Regularly built periphery contracts that enabled ecosystem integrations and expanded protocol usability."
 
 design:
   theme: engineeringresumes

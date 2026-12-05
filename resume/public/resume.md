@@ -18,11 +18,11 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 2024 – 2026
 
-- Core contract team across major protocol releases, including the **highly complex slashing upgrade** on a large, mature codebase, while the protocol held **peak TVL in the tens of billions**.
+- Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase, while the protocol held peak TVL in the tens of billions.
 
 - Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors.
 
-- Shifted into **agentic research and optimization**: helped optimize inference deployments for [Darkbloom](https://darkbloom.ai/), pitched the original idea for [Yukon](https://yukon.org/), and helped orchestrate research competitions.
+- Shifted into agentic research and optimization: helped optimize inference deployments for [Darkbloom](https://darkbloom.ai/), pitched the original idea for [Yukon](https://yukon.org/), and helped orchestrate research competitions.
 
 
 
@@ -32,7 +32,7 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 - Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year.
 
-- Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), **Witness Co**, **CoinRoutes**, and others.
+- Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), Witness Co, CoinRoutes, and others.
 
 
 
@@ -40,8 +40,8 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 2021 – 2022
 
-- Core contract team for the second major release: **rewrote the original protocol from the ground up** to improve UX, gas efficiency, and overall maintainability.
+- Core contract team for the second major release: rewrote the original protocol from the ground up to improve UX, gas efficiency, and overall maintainability.
 
-- Regularly built **periphery contracts** that enabled ecosystem integrations and expanded protocol usability.
+- Regularly built periphery contracts that enabled ecosystem integrations and expanded protocol usability.
 
 
