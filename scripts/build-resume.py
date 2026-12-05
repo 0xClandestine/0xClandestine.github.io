@@ -191,9 +191,11 @@ def build_private() -> None:
                 contact = contact.rsplit(": ", 1)[0].strip()
             # Split "Name, handle"; "@handle (Network)" → "Network: @handle"
             person, sep, handle = contact.partition(", ")
+            if "@" in handle and not handle.startswith("@"):
+                handle = f"**Email:** {handle}"
             handle_match = re.match(r"^(\S+)\s*\(([^)]+)\)\s*$", handle)
             if handle_match:
-                handle = f"{handle_match.group(2)}: {handle_match.group(1)}"
+                handle = f"**{handle_match.group(2)}:** {handle_match.group(1)}"
             if sep:
                 entries.append({
                     "name": f"**{project.strip()}** — {person}",
@@ -205,10 +207,14 @@ def build_private() -> None:
                     "date": contact,
                 })
         cv["sections"]["references"] = entries
-        # References render as right-aligned rows (project left, contact right)
+        # References render as rows (project left, contact right) with a left-aligned
+        # info column so "Telegram:" / "Email:" prefixes line up
         design = public.setdefault("design", {})
         entries_design = design.setdefault("entries", {})
-        entries_design["date_and_location_width"] = "5.5cm"
+        entries_design["date_and_location_width"] = "6.5cm"
+        entries_design["space_between_columns"] = "0.8em"
+        typography = design.setdefault("typography", {})
+        typography["date_and_location_column_alignment"] = "left"
         sections_design = design.setdefault("sections", {})
         sections_design["space_between_regular_entries"] = "0.6em"
         # Normal entries render the name verbatim so markdown bold can live in
