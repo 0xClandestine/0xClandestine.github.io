@@ -16,11 +16,9 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 2024 – 2026
 
-- Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase.
+- Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase, while the protocol held peak TVL in the tens of billions.
 
 - Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors.
-
-- Contributed to EigenLayer contracts while the protocol held peak TVL in the tens of billions.
 
 - Shifted into agentic research and optimization: helped optimize inference deployments for Darkbloom, pitched the original idea for Yukon, and helped orchestrate research competitions.
 
