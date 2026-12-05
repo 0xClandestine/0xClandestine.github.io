@@ -53,6 +53,8 @@ design:
     connections: rgb(0, 0, 0)
     section_titles: rgb(0, 0, 0)
     links: rgb(0, 0, 0)
+  entries:
+    short_second_row: true
   templates:
     education_entry:
       date_and_location_column: "LOCATION\nDATE"
