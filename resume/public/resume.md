@@ -7,7 +7,7 @@
 
 
 # Summary
-Self-taught smart contract engineer with nearly 7 years of production Ethereum experience. Business degree, no CS background — taught myself to program by building trading systems that managed real risk, then moved on-chain for the same guarantees with Uniswap and early DeFi.
+Self-taught smart contract engineer with over 6 years of production Ethereum experience. Business degree, no CS background — taught myself to program by building trading systems that managed real risk, then moved on-chain for the same guarantees with Uniswap and early DeFi.
 
 I've written contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. I regularly contribute to open-source projects including Solady, OpenZeppelin, and Foundry. I still prefer solutions that make the computer do less work.
 
