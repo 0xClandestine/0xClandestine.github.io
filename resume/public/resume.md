@@ -7,35 +7,41 @@
 
 
 # Summary
-Self-taught engineer with nearly 7 years of professional experience building and shipping production Ethereum smart contracts. Business degree, no CS background — learned to program the hard way (pre-AI Stack Overflow and docs era) by automating my own trading systems, then moved on-chain when I wanted the same guarantees with Uniswap and early DeFi.
+Self-taught smart contract engineer with nearly 7 years of production Ethereum experience. Business degree, no CS background — taught myself to program by building trading systems that managed real risk, then moved on-chain for the same guarantees with Uniswap and early DeFi.
 
-I've written contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. Gas costs forced me deep into optimization and computer science fundamentals; I enjoy making computers do less work.
+I've written contracts that have secured billions in deposits at peak with zero loss of funds. I design protocols first, then write code that stays correct under real economic pressure. I regularly contribute to open-source projects including Solady, OpenZeppelin, and Foundry. I still prefer solutions that make the computer do less work.
 
 # Experience
-## **Senior smart contract engineer · protocol team**, EigenLayer
+## **Senior Smart Contract Engineer · Protocol Team**, EigenLayer
 
 2024 – 2026
 
-- Core contract team across many major protocol releases.
+- Core contract team across major protocol releases, including the highly complex slashing upgrade on a large, mature codebase.
 
-- When the term "autoresearch" was coined, I shifted focus into agentic research and optimization, helping to create Darkbloom and Yukon.
+- Day-to-day work included protocol design discussions, code reviews, upgrade management, and responding to auditors.
+
+- Contributed to EigenLayer contracts while the protocol held peak TVL in the tens of billions.
+
+- Shifted into agentic research and optimization: helped optimize inference deployments for Darkbloom, pitched the original idea for Yukon, and helped orchestrate research competitions.
 
 
 
-## **Smart contract consulting & development · owner**, Contracting business
+## **Smart Contract Consulting & Development · Owner**, Contracting business
 
 2022 – 2024
 
-- Ran a contracting business offering smart contract consulting and hands-on development, on engagements from a few weeks to over a year.
+- Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year.
 
-- Clients included Fjord Foundry, where I drafted the core contracts for a liquidity bootstrapping protocol.
+- Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), Witness Co, CoinRoutes, and others.
 
 
 
-## **Senior smart contract engineer · protocol team**, Olympus DAO
+## **Senior Smart Contract Engineer · Protocol Team**, Olympus DAO
 
 2021 – 2022
 
-- Core contract team for the second major release.
+- Core contract team for the second major release: rewrote the original protocol from the ground up to improve UX, gas efficiency, and overall maintainability.
+
+- Regularly built periphery contracts that enabled ecosystem integrations and expanded protocol usability.
 
 
