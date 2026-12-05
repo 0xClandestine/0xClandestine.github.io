@@ -32,7 +32,7 @@ I've written contracts that have secured billions in deposits at peak with zero 
 
 - Ran a contracting business delivering smart contract consulting and hands-on development on engagements ranging from a few weeks to over a year.
 
-- Clients included Fjord Foundry (drafted the core contracts for their liquidity bootstrapping protocol), Witness Co, CoinRoutes, and others.
+- Clients included Fjord Foundry, Witness Co, CoinRoutes, and others.
 
 
 
