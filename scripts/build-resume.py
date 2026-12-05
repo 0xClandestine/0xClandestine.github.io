@@ -233,12 +233,16 @@ def build_private() -> None:
 
     print(f"wrote {MERGED.relative_to(ROOT)}")
 
+    safe_name = "-".join(name.split()) + "-CV"
+    out_pdf = f"{safe_name}.pdf"
+    out_html = f"{safe_name}.html"
+    out_md = f"{safe_name}.md"
     render([str(MERGED),
-            "--pdf-path", "resume-private.pdf",
-            "--html-path", "resume-private.html",
-            "--markdown-path", "resume-private.md"])
+            "--pdf-path", out_pdf,
+            "--html-path", out_html,
+            "--markdown-path", out_md])
 
-    for out in ("resume-private.pdf", "resume-private.html", "resume-private.md"):
+    for out in (out_pdf, out_html, out_md):
         path = OUT_DIR / out
         print(f"{'wrote' if path.exists() else 'MISSING'}: {path.relative_to(ROOT)}")
 
